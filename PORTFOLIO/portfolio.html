@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Purushotham Naidu Kakarla | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0b132b;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 2em;
+      margin-bottom: 8px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0b132b;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #00b4d8;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+
+    ul {
+      list-style-type: none;
+      margin-top: 10px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .skills li, .education li {
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      margin: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .project {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .contact {
+      background: #0b132b;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .contact a {
+      color: #00b4d8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #0b132b;
+      color: #fff;
+      font-size: 0.9em;
+    }
+
+    /* Scroll Animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Purushotham Naidu Kakarla</h1>
+    <p>Java Developer | SQL | Web Development</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>
+      Hello, I’m <b>Purushotham Naidu Kakarla</b>. I completed my <b>Bachelor’s in Computer Science</b> from <b>Vel Tech University, Chennai</b> with a CGPA of <b>78%</b>.
+      I have good knowledge of <b>Core Java</b> and <b>SQL</b>. I understand OOPs concepts like inheritance, polymorphism, encapsulation, and abstraction.
+      I also have experience in exception handling, collections, and JDBC for database connectivity.
+      I’m passionate about learning new technologies and building simple, efficient applications.
+    </p>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Technical Skills</h2>
+    <ul class="skills">
+      <li><b>Programming Languages:</b> Core Java, SQL</li>
+      <li><b>Web Technologies:</b> HTML, CSS, JavaScript</li>
+      <li><b>Database:</b> MySQL</li>
+      <li><b>Tools:</b> Eclipse, VS Code, MySQL Workbench, GitHub</li>
+      <li><b>Testing:</b> Manual Testing, Test Case Writing</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>🏥 Hospital Information Management System</h3>
+      <p>Developed a system to manage patient records, appointments, and billing using Java, SQL, HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <h3>📊 Online Survey System</h3>
+      <p>Built a web platform to collect and manage student feedback about faculty using Java, SQL, HTML, and CSS.</p>
+    </div>
+
+    <div class="project">
+      <h3>🛒 E-Commerce Web Application</h3>
+      <p>Created an online shopping site with product browsing, add-to-cart, and order features using Java and SQL.</p>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <h2>Education</h2>
+    <ul class="education">
+      <li><b>B.Tech (CSE)</b> — Vel Tech University, Chennai —<b>Year: 2024</b> — <b>CGPA: 78%</b></li>
+      <li><b>Intermediate (MPC)</b> — Sri Chaitanya RB3 Junior College — <b>Year: 2020</b></li>
+      <li><b>SSC</b> — Sri Sai Vijetha High School — <b>Year: 2018</b></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact fade-in">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:purushothamkakarla686@gmail.com">purushothamkakarla686@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919848051513">+91 9848051513</a></p>
+    <p>Location: Bangalore, India</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/purushotham-naidu-kakarla-b3a95b351" target="_blank">View Profile</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Purushotham Naidu Kakarla | Portfolio</p>
+  </footer>
+
+  <script>
+    // Fade-in animation when scrolling
+    const fadeEls = document.querySelectorAll(".fade-in");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    });
+
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
